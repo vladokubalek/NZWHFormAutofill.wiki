@@ -6,7 +6,7 @@
 4.2 Login and go to https://onlineservices.immigration.govt.nz/?WHS
  
 4.3 Select Germany
-![](NZWHFormAutofill/resources/country.png)
+![](https://github.com/vladokubalek/NZWHFormAutofill/blob/master/resources/country.png)
 4.4 Select
  
 Create an testing account on:
